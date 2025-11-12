@@ -20,6 +20,13 @@
       "descripcion": "Impresora Epson",
       "precio": 44.99,
       "createdAt": "2025-11-06T12:50:07.914Z"
+    },
+    {
+      "id": "dc57",
+      "nombre": "Teclado",
+      "descripcion": "Teclado mecanico",
+      "precio": 50,
+      "createdAt": "2025-11-06T15:22:52.777Z"
     }
   ]
 }
